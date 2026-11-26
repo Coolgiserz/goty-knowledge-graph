@@ -77,6 +77,8 @@ jobs:
         run: |
           mkdir -p _site/assets
           cp site/index.html _site/
+          cp site/versus.html _site/
+          cp site/insights.html _site/
           cp site/assets/index.css _site/assets/
           cp site/assets/vis-network.min.js _site/assets/
           # SEO/GEO：爬虫与 AI 助手的发现入口，与首页一起发布（缺一不可）

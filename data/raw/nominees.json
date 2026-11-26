@@ -1,0 +1,899 @@
+{
+ "_meta": {
+  "description": "Game of the Year 类别的完整提名名单（含落选作品）。每年第一项为得主。",
+  "compiled": "2026-11-26",
+  "method": "依据 Wikipedia / 官方颁奖页 / 主流游戏媒体的公开报道，经多来源交叉检索整理；尚未逐条对照官方存档，欢迎通过 Issue 勘误。",
+  "group_rule": "group 字段用于统计归并：仅合并同一厂牌的更名或分部（Nintendo EAD/EAD Tokyo/EPD → Nintendo，Rockstar North/San Diego → Rockstar Games）；不同工作室即使同属一家母公司也不合并。"
+ },
+ "years": [
+  {
+   "year": 2006,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "The Elder Scrolls IV: Oblivion",
+     "title_zh": "上古卷轴IV：湮没",
+     "studio": "Bethesda Game Studios",
+     "group": "Bethesda Game Studios",
+     "won": true
+    },
+    {
+     "title": "Gears of War",
+     "title_zh": "战争机器",
+     "studio": "Epic Games",
+     "group": "Epic Games",
+     "won": false
+    },
+    {
+     "title": "Guitar Hero II",
+     "title_zh": "吉他英雄II",
+     "studio": "Harmonix",
+     "group": "Harmonix",
+     "won": false
+    },
+    {
+     "title": "Okami",
+     "title_zh": "大神",
+     "studio": "Clover Studio",
+     "group": "Clover Studio",
+     "won": false
+    },
+    {
+     "title": "Tom Clancy's Ghost Recon Advanced Warfighter",
+     "title_zh": "幽灵行动：尖峰战士",
+     "studio": "Ubisoft Paris",
+     "group": "Ubisoft Paris",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "BioShock",
+     "title_zh": "生化奇兵",
+     "studio": "Irrational Games",
+     "group": "Irrational Games",
+     "won": true
+    },
+    {
+     "title": "Halo 3",
+     "title_zh": "光环3",
+     "studio": "Bungie",
+     "group": "Bungie",
+     "won": false
+    },
+    {
+     "title": "Mass Effect",
+     "title_zh": "质量效应",
+     "studio": "BioWare",
+     "group": "BioWare",
+     "won": false
+    },
+    {
+     "title": "The Orange Box",
+     "title_zh": "橙盒",
+     "studio": "Valve",
+     "group": "Valve",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2008,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "Grand Theft Auto IV",
+     "title_zh": "侠盗猎车手IV",
+     "studio": "Rockstar North",
+     "group": "Rockstar Games",
+     "won": true
+    },
+    {
+     "title": "Fallout 3",
+     "title_zh": "辐射3",
+     "studio": "Bethesda Game Studios",
+     "group": "Bethesda Game Studios",
+     "won": false
+    },
+    {
+     "title": "Gears of War 2",
+     "title_zh": "战争机器2",
+     "studio": "Epic Games",
+     "group": "Epic Games",
+     "won": false
+    },
+    {
+     "title": "LittleBigPlanet",
+     "title_zh": "小小大星球",
+     "studio": "Media Molecule",
+     "group": "Media Molecule",
+     "won": false
+    },
+    {
+     "title": "Metal Gear Solid 4: Guns of the Patriots",
+     "title_zh": "合金装备4：爱国者之枪",
+     "studio": "Kojima Productions",
+     "group": "Kojima Productions",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2009,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "Uncharted 2: Among Thieves",
+     "title_zh": "神秘海域2：纵横四海",
+     "studio": "Naughty Dog",
+     "group": "Naughty Dog",
+     "won": true
+    },
+    {
+     "title": "Assassin's Creed II",
+     "title_zh": "刺客信条II",
+     "studio": "Ubisoft Montreal",
+     "group": "Ubisoft Montreal",
+     "won": false
+    },
+    {
+     "title": "Batman: Arkham Asylum",
+     "title_zh": "蝙蝠侠：阿卡姆疯人院",
+     "studio": "Rocksteady Studios",
+     "group": "Rocksteady Studios",
+     "won": false
+    },
+    {
+     "title": "Call of Duty: Modern Warfare 2",
+     "title_zh": "使命召唤：现代战争2",
+     "studio": "Infinity Ward",
+     "group": "Infinity Ward",
+     "won": false
+    },
+    {
+     "title": "Left 4 Dead 2",
+     "title_zh": "求生之路2",
+     "studio": "Valve",
+     "group": "Valve",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2010,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "Red Dead Redemption",
+     "title_zh": "荒野大镖客：救赎",
+     "studio": "Rockstar San Diego",
+     "group": "Rockstar Games",
+     "won": true
+    },
+    {
+     "title": "Call of Duty: Black Ops",
+     "title_zh": "使命召唤：黑色行动",
+     "studio": "Treyarch",
+     "group": "Treyarch",
+     "won": false
+    },
+    {
+     "title": "God of War III",
+     "title_zh": "战神III",
+     "studio": "Santa Monica Studio",
+     "group": "Santa Monica Studio",
+     "won": false
+    },
+    {
+     "title": "Halo: Reach",
+     "title_zh": "光环：致远星",
+     "studio": "Bungie",
+     "group": "Bungie",
+     "won": false
+    },
+    {
+     "title": "Mass Effect 2",
+     "title_zh": "质量效应2",
+     "studio": "BioWare",
+     "group": "BioWare",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "The Elder Scrolls V: Skyrim",
+     "title_zh": "上古卷轴V：天际",
+     "studio": "Bethesda Game Studios",
+     "group": "Bethesda Game Studios",
+     "won": true
+    },
+    {
+     "title": "Batman: Arkham City",
+     "title_zh": "蝙蝠侠：阿卡姆之城",
+     "studio": "Rocksteady Studios",
+     "group": "Rocksteady Studios",
+     "won": false
+    },
+    {
+     "title": "The Legend of Zelda: Skyward Sword",
+     "title_zh": "塞尔达传说：天空之剑",
+     "studio": "Nintendo EAD",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "Portal 2",
+     "title_zh": "传送门2",
+     "studio": "Valve",
+     "group": "Valve",
+     "won": false
+    },
+    {
+     "title": "Uncharted 3: Drake's Deception",
+     "title_zh": "神秘海域3：德雷克的骗局",
+     "studio": "Naughty Dog",
+     "group": "Naughty Dog",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2012,
+   "body": "Spike VGA",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "The Walking Dead",
+     "title_zh": "行尸走肉（第一季）",
+     "studio": "Telltale Games",
+     "group": "Telltale Games",
+     "won": true
+    },
+    {
+     "title": "Assassin's Creed III",
+     "title_zh": "刺客信条III",
+     "studio": "Ubisoft Montreal",
+     "group": "Ubisoft Montreal",
+     "won": false
+    },
+    {
+     "title": "Dishonored",
+     "title_zh": "耻辱",
+     "studio": "Arkane Studios",
+     "group": "Arkane Studios",
+     "won": false
+    },
+    {
+     "title": "Journey",
+     "title_zh": "风之旅人",
+     "studio": "thatgamecompany",
+     "group": "thatgamecompany",
+     "won": false
+    },
+    {
+     "title": "Mass Effect 3",
+     "title_zh": "质量效应3",
+     "studio": "BioWare",
+     "group": "BioWare",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "body": "VGX",
+   "source": "https://en.wikipedia.org/wiki/Spike_Video_Game_Awards",
+   "nominees": [
+    {
+     "title": "Grand Theft Auto V",
+     "title_zh": "侠盗猎车手V",
+     "studio": "Rockstar North",
+     "group": "Rockstar Games",
+     "won": true
+    },
+    {
+     "title": "BioShock Infinite",
+     "title_zh": "生化奇兵：无限",
+     "studio": "Irrational Games",
+     "group": "Irrational Games",
+     "won": false
+    },
+    {
+     "title": "Super Mario 3D World",
+     "title_zh": "超级马里奥3D世界",
+     "studio": "Nintendo EAD Tokyo",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "The Last of Us",
+     "title_zh": "最后生还者",
+     "studio": "Naughty Dog",
+     "group": "Naughty Dog",
+     "won": false
+    },
+    {
+     "title": "Tomb Raider",
+     "title_zh": "古墓丽影",
+     "studio": "Crystal Dynamics",
+     "group": "Crystal Dynamics",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2014",
+   "nominees": [
+    {
+     "title": "Dragon Age: Inquisition",
+     "title_zh": "龙腾世纪：审判",
+     "studio": "BioWare",
+     "group": "BioWare",
+     "won": true
+    },
+    {
+     "title": "Bayonetta 2",
+     "title_zh": "猎天使魔女2",
+     "studio": "PlatinumGames",
+     "group": "PlatinumGames",
+     "won": false
+    },
+    {
+     "title": "Dark Souls II",
+     "title_zh": "黑暗之魂II",
+     "studio": "FromSoftware",
+     "group": "FromSoftware",
+     "won": false
+    },
+    {
+     "title": "Hearthstone",
+     "title_zh": "炉石传说",
+     "studio": "Blizzard Entertainment",
+     "group": "Blizzard Entertainment",
+     "won": false
+    },
+    {
+     "title": "Middle-earth: Shadow of Mordor",
+     "title_zh": "中土世界：暗影魔多",
+     "studio": "Monolith Productions",
+     "group": "Monolith Productions",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2015",
+   "nominees": [
+    {
+     "title": "The Witcher 3: Wild Hunt",
+     "title_zh": "巫师3：狂猎",
+     "studio": "CD Projekt Red",
+     "group": "CD Projekt Red",
+     "won": true
+    },
+    {
+     "title": "Bloodborne",
+     "title_zh": "血源诅咒",
+     "studio": "FromSoftware",
+     "group": "FromSoftware",
+     "won": false
+    },
+    {
+     "title": "Fallout 4",
+     "title_zh": "辐射4",
+     "studio": "Bethesda Game Studios",
+     "group": "Bethesda Game Studios",
+     "won": false
+    },
+    {
+     "title": "Metal Gear Solid V: The Phantom Pain",
+     "title_zh": "合金装备V：幻痛",
+     "studio": "Kojima Productions",
+     "group": "Kojima Productions",
+     "won": false
+    },
+    {
+     "title": "Super Mario Maker",
+     "title_zh": "超级马里奥创作家",
+     "studio": "Nintendo EAD",
+     "group": "Nintendo",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2016",
+   "nominees": [
+    {
+     "title": "Overwatch",
+     "title_zh": "守望先锋",
+     "studio": "Blizzard Entertainment",
+     "group": "Blizzard Entertainment",
+     "won": true
+    },
+    {
+     "title": "Doom",
+     "title_zh": "毁灭战士",
+     "studio": "id Software",
+     "group": "id Software",
+     "won": false
+    },
+    {
+     "title": "Inside",
+     "title_zh": "INSIDE",
+     "studio": "Playdead",
+     "group": "Playdead",
+     "won": false
+    },
+    {
+     "title": "Titanfall 2",
+     "title_zh": "泰坦陨落2",
+     "studio": "Respawn Entertainment",
+     "group": "Respawn Entertainment",
+     "won": false
+    },
+    {
+     "title": "Uncharted 4: A Thief's End",
+     "title_zh": "神秘海域4：盗贼末路",
+     "studio": "Naughty Dog",
+     "group": "Naughty Dog",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2017",
+   "nominees": [
+    {
+     "title": "The Legend of Zelda: Breath of the Wild",
+     "title_zh": "塞尔达传说：旷野之息",
+     "studio": "Nintendo EPD",
+     "group": "Nintendo",
+     "won": true
+    },
+    {
+     "title": "Super Mario Odyssey",
+     "title_zh": "超级马里奥：奥德赛",
+     "studio": "Nintendo EPD",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "Persona 5",
+     "title_zh": "女神异闻录5",
+     "studio": "Atlus",
+     "group": "Atlus",
+     "won": false
+    },
+    {
+     "title": "Horizon Zero Dawn",
+     "title_zh": "地平线：零之曙光",
+     "studio": "Guerrilla Games",
+     "group": "Guerrilla Games",
+     "won": false
+    },
+    {
+     "title": "PlayerUnknown's Battlegrounds",
+     "title_zh": "绝地求生",
+     "studio": "PUBG Corporation",
+     "group": "PUBG Corporation",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2018",
+   "nominees": [
+    {
+     "title": "God of War",
+     "title_zh": "战神（2018）",
+     "studio": "Santa Monica Studio",
+     "group": "Santa Monica Studio",
+     "won": true
+    },
+    {
+     "title": "Assassin's Creed Odyssey",
+     "title_zh": "刺客信条：奥德赛",
+     "studio": "Ubisoft Quebec",
+     "group": "Ubisoft Quebec",
+     "won": false
+    },
+    {
+     "title": "Celeste",
+     "title_zh": "蔚蓝",
+     "studio": "Maddy Makes Games",
+     "group": "Maddy Makes Games",
+     "won": false
+    },
+    {
+     "title": "Marvel's Spider-Man",
+     "title_zh": "漫威蜘蛛侠",
+     "studio": "Insomniac Games",
+     "group": "Insomniac Games",
+     "won": false
+    },
+    {
+     "title": "Monster Hunter: World",
+     "title_zh": "怪物猎人：世界",
+     "studio": "Capcom",
+     "group": "Capcom",
+     "won": false
+    },
+    {
+     "title": "Red Dead Redemption 2",
+     "title_zh": "荒野大镖客：救赎2",
+     "studio": "Rockstar Games",
+     "group": "Rockstar Games",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2019",
+   "nominees": [
+    {
+     "title": "Sekiro: Shadows Die Twice",
+     "title_zh": "只狼：影逝二度",
+     "studio": "FromSoftware",
+     "group": "FromSoftware",
+     "won": true
+    },
+    {
+     "title": "Control",
+     "title_zh": "控制",
+     "studio": "Remedy Entertainment",
+     "group": "Remedy Entertainment",
+     "won": false
+    },
+    {
+     "title": "Death Stranding",
+     "title_zh": "死亡搁浅",
+     "studio": "Kojima Productions",
+     "group": "Kojima Productions",
+     "won": false
+    },
+    {
+     "title": "Resident Evil 2",
+     "title_zh": "生化危机2",
+     "studio": "Capcom",
+     "group": "Capcom",
+     "won": false
+    },
+    {
+     "title": "Super Smash Bros. Ultimate",
+     "title_zh": "任天堂明星大乱斗 特别版",
+     "studio": "Sora / Bandai Namco Studios",
+     "group": "Sora / Bandai Namco Studios",
+     "won": false
+    },
+    {
+     "title": "The Outer Worlds",
+     "title_zh": "天外世界",
+     "studio": "Obsidian Entertainment",
+     "group": "Obsidian Entertainment",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2020",
+   "nominees": [
+    {
+     "title": "The Last of Us Part II",
+     "title_zh": "最后生还者 第二部",
+     "studio": "Naughty Dog",
+     "group": "Naughty Dog",
+     "won": true
+    },
+    {
+     "title": "Animal Crossing: New Horizons",
+     "title_zh": "集合啦！动物森友会",
+     "studio": "Nintendo EPD",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "Doom Eternal",
+     "title_zh": "毁灭战士：永恒",
+     "studio": "id Software",
+     "group": "id Software",
+     "won": false
+    },
+    {
+     "title": "Final Fantasy VII Remake",
+     "title_zh": "最终幻想VII 重制版",
+     "studio": "Square Enix",
+     "group": "Square Enix",
+     "won": false
+    },
+    {
+     "title": "Ghost of Tsushima",
+     "title_zh": "对马岛之魂",
+     "studio": "Sucker Punch Productions",
+     "group": "Sucker Punch Productions",
+     "won": false
+    },
+    {
+     "title": "Hades",
+     "title_zh": "哈迪斯",
+     "studio": "Supergiant Games",
+     "group": "Supergiant Games",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2021",
+   "nominees": [
+    {
+     "title": "It Takes Two",
+     "title_zh": "双人成行",
+     "studio": "Hazelight Studios",
+     "group": "Hazelight Studios",
+     "won": true
+    },
+    {
+     "title": "Deathloop",
+     "title_zh": "死亡循环",
+     "studio": "Arkane Studios",
+     "group": "Arkane Studios",
+     "won": false
+    },
+    {
+     "title": "Metroid Dread",
+     "title_zh": "密特罗德 生存恐惧",
+     "studio": "MercurySteam / Nintendo EPD",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "Psychonauts 2",
+     "title_zh": "Psychonauts 2",
+     "studio": "Double Fine",
+     "group": "Double Fine",
+     "won": false
+    },
+    {
+     "title": "Ratchet & Clank: Rift Apart",
+     "title_zh": "瑞奇与叮当：时空裂缝",
+     "studio": "Insomniac Games",
+     "group": "Insomniac Games",
+     "won": false
+    },
+    {
+     "title": "Resident Evil Village",
+     "title_zh": "生化危机：村庄",
+     "studio": "Capcom",
+     "group": "Capcom",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2022",
+   "nominees": [
+    {
+     "title": "Elden Ring",
+     "title_zh": "艾尔登法环",
+     "studio": "FromSoftware",
+     "group": "FromSoftware",
+     "won": true
+    },
+    {
+     "title": "A Plague Tale: Requiem",
+     "title_zh": "瘟疫传说：安魂曲",
+     "studio": "Asobo Studio",
+     "group": "Asobo Studio",
+     "won": false
+    },
+    {
+     "title": "God of War Ragnarök",
+     "title_zh": "战神：诸神黄昏",
+     "studio": "Santa Monica Studio",
+     "group": "Santa Monica Studio",
+     "won": false
+    },
+    {
+     "title": "Horizon Forbidden West",
+     "title_zh": "地平线 西之绝境",
+     "studio": "Guerrilla Games",
+     "group": "Guerrilla Games",
+     "won": false
+    },
+    {
+     "title": "Stray",
+     "title_zh": "迷失",
+     "studio": "BlueTwelve Studio",
+     "group": "BlueTwelve Studio",
+     "won": false
+    },
+    {
+     "title": "Xenoblade Chronicles 3",
+     "title_zh": "异度神剑3",
+     "studio": "Monolith Soft",
+     "group": "Monolith Soft",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2023",
+   "nominees": [
+    {
+     "title": "Baldur's Gate 3",
+     "title_zh": "博德之门3",
+     "studio": "Larian Studios",
+     "group": "Larian Studios",
+     "won": true
+    },
+    {
+     "title": "Alan Wake 2",
+     "title_zh": "心灵杀手2",
+     "studio": "Remedy Entertainment",
+     "group": "Remedy Entertainment",
+     "won": false
+    },
+    {
+     "title": "Marvel's Spider-Man 2",
+     "title_zh": "漫威蜘蛛侠2",
+     "studio": "Insomniac Games",
+     "group": "Insomniac Games",
+     "won": false
+    },
+    {
+     "title": "Resident Evil 4",
+     "title_zh": "生化危机4",
+     "studio": "Capcom",
+     "group": "Capcom",
+     "won": false
+    },
+    {
+     "title": "Super Mario Bros. Wonder",
+     "title_zh": "超级马里奥兄弟：惊奇",
+     "studio": "Nintendo EPD",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "The Legend of Zelda: Tears of the Kingdom",
+     "title_zh": "塞尔达传说：王国之泪",
+     "studio": "Nintendo EPD",
+     "group": "Nintendo",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2024",
+   "nominees": [
+    {
+     "title": "Astro Bot",
+     "title_zh": "宇宙机器人",
+     "studio": "Team Asobi",
+     "group": "Team Asobi",
+     "won": true
+    },
+    {
+     "title": "Balatro",
+     "title_zh": "小丑牌",
+     "studio": "LocalThunk",
+     "group": "LocalThunk",
+     "won": false
+    },
+    {
+     "title": "Black Myth: Wukong",
+     "title_zh": "黑神话：悟空",
+     "studio": "Game Science",
+     "group": "Game Science",
+     "won": false
+    },
+    {
+     "title": "Elden Ring: Shadow of the Erdtree",
+     "title_zh": "艾尔登法环：黄金树幽影",
+     "studio": "FromSoftware",
+     "group": "FromSoftware",
+     "won": false
+    },
+    {
+     "title": "Final Fantasy VII Rebirth",
+     "title_zh": "最终幻想VII 重生",
+     "studio": "Square Enix",
+     "group": "Square Enix",
+     "won": false
+    },
+    {
+     "title": "Metaphor: ReFantazio",
+     "title_zh": "暗喻幻想：ReFantazio",
+     "studio": "Studio Zero",
+     "group": "Studio Zero",
+     "won": false
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "body": "The Game Awards",
+   "source": "https://en.wikipedia.org/wiki/The_Game_Awards_2025",
+   "nominees": [
+    {
+     "title": "Clair Obscur: Expedition 33",
+     "title_zh": "光与影：33号远征队",
+     "studio": "Sandfall Interactive",
+     "group": "Sandfall Interactive",
+     "won": true
+    },
+    {
+     "title": "Death Stranding 2: On the Beach",
+     "title_zh": "死亡搁浅2：冥滩",
+     "studio": "Kojima Productions",
+     "group": "Kojima Productions",
+     "won": false
+    },
+    {
+     "title": "Donkey Kong Bananza",
+     "title_zh": "咚奇刚：蕉力全开",
+     "studio": "Nintendo EPD",
+     "group": "Nintendo",
+     "won": false
+    },
+    {
+     "title": "Hades II",
+     "title_zh": "哈迪斯II",
+     "studio": "Supergiant Games",
+     "group": "Supergiant Games",
+     "won": false
+    },
+    {
+     "title": "Hollow Knight: Silksong",
+     "title_zh": "空洞骑士：丝之歌",
+     "studio": "Team Cherry",
+     "group": "Team Cherry",
+     "won": false
+    },
+    {
+     "title": "Kingdom Come: Deliverance II",
+     "title_zh": "天国：拯救2",
+     "studio": "Warhorse Studios",
+     "group": "Warhorse Studios",
+     "won": false
+    }
+   ]
+  }
+ ]
+}

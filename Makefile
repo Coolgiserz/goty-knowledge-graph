@@ -33,6 +33,8 @@ build: site
 site:
 	$(PY) src/build.py
 	$(PY) src/build_site.py
+	$(PY) src/build_versus.py
+	$(PY) src/build_insights.py
 
 ## insight：快速启动【洞察模式】（只读浏览：原始数据页 + 原始洞察页，http://localhost:8080）
 insight:

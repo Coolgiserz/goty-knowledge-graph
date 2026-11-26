@@ -80,6 +80,8 @@ make build
 ## 4. 修改构建脚本
 
 - `src/build.py`：负责合并、生成 CSV 与 `graph.json`、写教程。输出路径均为相对于仓库根目录，已无硬编码绝对路径。
+- `src/build_versus.py`：由 `data/raw/nominees.json`（每届 GOTY 的完整提名名单，每年第一项为得主）生成**自包含**的 `site/versus.html`（年度对决页，含陪跑榜等统计，内容在构建期预渲染）。`tests/test_nominees.py` 校验：每年恰一位得主、得主与图谱 GOTY 一致、统计自洽、已提交页面与数据同步。更新提名数据后运行 `make site` 即可，CI 会在页面过期时失败。
+- `src/build_insights.py`：由 `analysis/output/*.json` 与 `*.csv` 生成**自包含**的 `site/insights.html`（零外部依赖的 SVG 交互图表页）。`tests/test_insights.py` 校验页面与挖掘产物同步。
 - `src/build_site.py`：把 `data/graph.json` 内联进 `site/index.html`，并复制 `vendor/vis-network.min.js` 到 `site/assets/`。网站是**纯静态、数据内联**，因此可离线双击打开，也可被任意静态服务器 / nginx 托管。
 
 ## 5. 更新前端依赖（vis-network）
