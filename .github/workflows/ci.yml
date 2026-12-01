@@ -44,7 +44,7 @@ jobs:
   # 设计原则：tag 由 CI/CD 产出，不手动打；版本号是唯一真相源。
   tag-release:
     needs: lint-test
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -52,26 +52,23 @@ jobs:
       - name: Checkout (full history for tags)
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.sha }}
           fetch-depth: 0
 
-      - name: Resolve version tag from pyproject.toml
-        id: ver
+      - name: Set up Python for TOML parsing
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Create and push version tag if missing
         run: |
-          VERSION=$(grep -m1 '^version' pyproject.toml | sed -E 's/version[[:space:]]*=[[:space:]]*"([^"]+)"/\1/')
+          VERSION=$(python -c 'import tomllib; print(tomllib.loads(open("pyproject.toml", encoding="utf-8").read())["project"]["version"])')
           TAG="v${VERSION}"
-          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
-          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
-          if git rev-parse "${TAG}" >/dev/null 2>&1; then
-            echo "exists=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "exists=false" >> "$GITHUB_OUTPUT"
+          if git show-ref --verify --quiet "refs/tags/${TAG}"; then
+            echo "Tag ${TAG} already exists"
+            exit 0
           fi
 
-      - name: Create and push tag
-        if: steps.ver.outputs.exists == 'false'
-        env:
-          TAG: ${{ steps.ver.outputs.tag }}
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git tag -a "${TAG}" -m "${TAG}"

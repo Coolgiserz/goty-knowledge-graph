@@ -1,24 +1,19 @@
-# 🎮 近 20 年年度最佳游戏知识图谱（GOTY Knowledge Graph）
+# 年度最佳游戏知识图谱（GOTY Knowledge Graph）
 
-一个覆盖 **2006–2025** 年度最佳游戏（Game of the Year）的开放知识图谱：既可**在浏览器里交互式浏览**力导向图谱，也能把整套数据**一键导入 Neo4j** 做图查询分析，还能在网页上调参做**数据挖掘探索**。
+探索 **2006–2025** 年的年度最佳游戏、提名作品与开发商代表作。你可以在网页上按年份、工作室或类型浏览图谱，也可以把数据导入 Neo4j，用 Cypher 查询作品之间的关系。
 
-> 数据来源：Spike VGA / VGX（2006–2013）+ The Game Awards（2014–2025，含 2025 年黑马《光与影：33 号远征队》）。游戏元数据为基于公开资料的二次整理，仅供学习研究。
+[知识图谱](https://weirdgiser.site/goty-knowledge-graph/) · [年度对决](https://weirdgiser.site/goty-knowledge-graph/versus.html) · [洞察图表](https://weirdgiser.site/goty-knowledge-graph/insights.html)
 
----
+![2006–2025 年度最佳游戏知识图谱截图](docs/images/goty-2006-2026.png)
 
-## ✨ 特性
+## 可以探索什么
 
-- **交互式知识图谱网站**：力导向图，点击节点看详情；支持按**年份 / 工作室 / 类型**筛选、关键词搜索、图谱↔表格双视图。
-- **🌐 数据探索（探索 SPA）**：内置 FastAPI 探索 API + 原生 ES Module 探索 SPA。打开网站**首先看到原始数据页与洞察页**（v1 只读：图谱 + 表格 + 节点洞察）；点「开始数据探索」才进入探索 SPA——默认直接呈现标准口径的静态分析结果，点「自定义探索」才调参，结果在独立面板、不覆盖默认分析。
-- **⚔️ 年度对决（`site/versus.html`）**：不只看得主——收录 2006–2025 每届 GOTY 的**完整提名名单**（107 个席位，87 部落选作品），并统计「陪跑榜」（提名多却从未夺冠，如 Capcom、小岛工作室、Valve、Insomniac）、夺冠转化率、同厂牌自相竞争。数据在 `data/raw/nominees.json`，页面由 `make site` 生成，Pages 同步发布。
-- **📊 洞察图表（`site/insights.html`）**：把 `analysis/output/` 的离线图挖掘结论（GOTY 区分度因子、类型过指数、2006–2025 时代热点演化、开发商风格空间、PCA 聚类与 GOTY 亲和度）渲染为纯静态交互 SVG 图表，Pages 同步发布。
-- **完整属性**：每款年度最佳游戏都挖掘了类别 / 玩法 / 独特之处 / 缺点·争议 / 评分 / 主要奖项 / 影响力。
-- **重点：开发商其他作品**：不仅收录 GOTY，还展开其开发商的**其他代表作**（如 Rockstar 的 GTA 前作与 RDR、FromSoftware 的魂系列），形成「工作室 → 作品」关系网。
-- **可导入 Neo4j**：提供标准 CSV 数据集 + 离线 / 在线两种导入方式 + 自动导入脚本。
-- **开箱即部署**：支持本地 `make serve`、Docker / docker-compose 一键部署；静态站点也可通过 `make serve-static` 离线打开。
+- **知识图谱**支持关键词搜索、年份／工作室／类型筛选，以及图谱与表格切换。点击节点即可查看玩法、评分、奖项和开发商其他作品。
+- **年度对决**收录历届完整提名名单，共 107 个提名席位、87 部未夺冠作品。页面比较工作室的提名次数、夺冠转化率和同厂牌竞争情况。
+- **洞察图表**展示离线分析结果，包括 GOTY 区分度因子、类型偏好、时代热点、开发商风格和 PCA 聚类。
+- **数据探索**提供可调参的分析和交互式图查询。打开 `/explore/` 可查看默认分析，或通过「自定义探索」运行自己的参数组合。
 
----
-![img.png](docs/images/goty-2006-2026.png)
+奖项数据来自 Spike VGA／VGX（2006–2013）和 The Game Awards（2014–2025）。游戏元数据根据公开资料整理。
 
 ## 📊 数据规模
 
@@ -33,56 +28,25 @@
 
 ---
 
-## 🚀 快速开始
+## 快速开始
 
-### 方式零：洞察模式（只读，推荐先看这个）
+本地启动后访问 `http://localhost:8080`。用 `PORT=8081` 可更换端口。
 
-```bash
-make insight          # 只读浏览「原始数据页 + 原始洞察页」，默认 http://localhost:8080
-```
+| 想做什么 | 命令 |
+| --- | --- |
+| 浏览静态图谱、年度对决和洞察图表 | `make serve-static`（需要 Python 3） |
+| 启动只读洞察模式 | `make insight` |
+| 启动 FastAPI，并在 `/explore/` 调参探索 | `make serve` |
+| 用 Docker 运行网站并启用探索 | `make run EXPLORATION=true` |
+| 用 Docker Compose 启动网站 | `make up` |
 
-### 方式一：数据探索 + 原图谱（需后端）
+静态图谱的数据已内联，也可以直接打开 `site/index.html`。GitHub Pages 提供三个静态页面，参数化探索由 FastAPI 提供。使用 Python 后端时，先安装 uv 并运行 `uv sync --frozen`。
 
-```bash
-make serve            # 启动 FastAPI（API + 洞察页 + /explore 探索 SPA），默认 http://localhost:8080
-# 原始数据页/洞察： http://localhost:8080/        （默认落地页）
-# 探索 SPA：       http://localhost:8080/explore  （调参数做数据挖掘，需主动进入）
-```
+### 导入 Neo4j
 
-### 方式二：仅浏览原静态图谱（零后端依赖）
+默认图后端是 NetworkX。运行 `make neo4j` 可启动本地 Neo4j 并导入数据，浏览器入口为 `http://localhost:7474`。如需让网站使用 Neo4j，在 `.env` 中设置 `GOTY_GRAPH_BACKEND=neo4j`，再执行 `docker-compose --profile neo4j up -d --build`。导入服务会等待 Neo4j 健康检查通过。
 
-```bash
-make serve-static     # 仅静态托管 site/，默认 http://localhost:8080
-# 或： cd site && python3 -m http.server 8080
-```
-
-也可以**直接双击 `site/index.html`** 离线打开（数据已内联，无需联网；但此方式不含探索 API）。
-
-### 方式三：Docker 托管
-
-```bash
-make docker           # 构建镜像 goty-knowledge-graph
-make run              # 运行容器，访问 http://localhost:8080
-```
-
-### 方式四：全栈（网站 + 可选 Neo4j）
-
-```bash
-make up                                  # 默认：web 容器同源托管一切，图后端 networkx
-# 原始数据页/洞察： http://localhost:8080/   探索 SPA： http://localhost:8080/explore/
-# API：             http://localhost:8080/api/meta
-# Neo4j Browser（可选，仅 --profile neo4j 时）： http://localhost:7474
-#
-# 体验 Neo4j（Cypher 驱动）： .env 设 GOTY_GRAPH_BACKEND=neo4j，再 docker-compose --profile neo4j up -d
-```
-
-`docker-compose` 会在 Neo4j 健康检查通过后，由 `importer` 服务自动把数据集导入图库。导入细节见 **[docs/neo4j_tutorial.md](docs/neo4j_tutorial.md)**。
-
-### 方式五：导入到你自己的 Neo4j 实例
-
-如果你已有 Neo4j（非云 Aura），把 `data/csv/` 放到其 `import` 目录后执行 `cypher-shell -u <user> -p <password> -f scripts/init.cypher`；或一键起一个本地 Neo4j 并自动导入：`make neo4j`。详细说明与示例查询见 **[docs/neo4j_tutorial.md](docs/neo4j_tutorial.md)**。
-
----
+已有自托管 Neo4j 时，把 `data/csv/` 中的文件放入实例的 `import` 目录，再执行 `cypher-shell -u <user> -f scripts/init.cypher`。导入步骤与示例查询见 [Neo4j 导入教程](docs/neo4j_tutorial.md)。
 
 ## 🌐 数据探索与图谱浏览
 
@@ -162,6 +126,10 @@ make up                                  # 默认：web 容器同源托管一切
 | [SECURITY_REPORT.md](SECURITY_REPORT.md) | 独立漏洞报告 |
 
 ---
+
+## 版本与发布
+
+发布前更新 `pyproject.toml` 中的项目版本，并运行 `uv lock` 同步锁文件。每次推送到 `main` 都会触发 [CI](.github/workflows/ci.yml)。检查通过后，CI 为当前提交创建并推送 `v<版本号>` 标签。若标签已存在，CI 会保留原标签指向。标签生成后，可在 [GitHub Releases](https://github.com/Coolgiserz/goty-knowledge-graph/releases) 选用该标签发布。
 
 ## 📜 许可与数据归属
 
