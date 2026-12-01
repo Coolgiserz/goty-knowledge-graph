@@ -51,6 +51,20 @@ touch _site/.nojekyll        # 禁用 Jekyll
 
 **目录布局不能改**：首页用相对路径引用 `assets/...`，资源必须放在 `assets/` 子目录下，平铺会导致子路径部署（`user.github.io/<repo>/`）时 404。
 
+### 访客统计（Cloudflare Web Analytics，可选）
+
+静态站点默认**零外链**以保证离线打开与测试一致性。如需开启访客统计：
+
+1. 在 Cloudflare Dashboard → **Web Analytics** 添加站点，复制生成的 `token`。
+2. 在 GitHub 仓库 `Settings → Secrets and variables → Actions → Variables`（或 `Secrets`）新增 `CF_WEB_ANALYTICS_TOKEN`，填入该 token。
+3. 重新触发 Pages 部署即可。Workflow 会在打包 `_site/` 时自动调用 `scripts/inject_cf_analytics.py` 注入统计脚本（跳过 `google*.html` 验证文件）；未配置时自动跳过。
+
+手动部署时也可直接执行：
+
+```bash
+CF_WEB_ANALYTICS_TOKEN=<your_token> python3 scripts/inject_cf_analytics.py _site
+```
+
 ---
 
 ## 二、完整站点部署（含探索后端）

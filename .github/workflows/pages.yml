@@ -103,6 +103,16 @@ jobs:
           find _site -type f | sort
           du -sh _site
 
+      - name: Inject Cloudflare Web Analytics
+        env:
+          CF_WEB_ANALYTICS_TOKEN: ${{ vars.CF_WEB_ANALYTICS_TOKEN || secrets.CF_WEB_ANALYTICS_TOKEN }}
+        run: |
+          if [ -n "$CF_WEB_ANALYTICS_TOKEN" ]; then
+            python3 scripts/inject_cf_analytics.py _site
+          else
+            echo "::notice::未配置 CF_WEB_ANALYTICS_TOKEN，跳过 Cloudflare Web Analytics 注入。"
+          fi
+
       # 官方推荐：为 Pages 写入 base_path 等配置（子路径站点必需）
       - name: Configure Pages
         uses: actions/configure-pages@v5
